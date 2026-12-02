@@ -558,8 +558,8 @@ Cycle detected: Slice analysis ->
     - Method <org.tzi.use.uml.ocl.expr.ExpStdOp.checkTypeSystemWarnings(org.tzi.use.uml.ocl.expr.operations.OpGeneric, [Lorg.tzi.use.uml.ocl.expr.Expression;, [Lorg.tzi.use.uml.ocl.type.Type;, org.tzi.use.uml.ocl.type.Type)> gets field <org.tzi.use.config.Options$WarningType.WARN> in (ExpStdOp.java:141)
     - Method <org.tzi.use.uml.ocl.expr.ExpStdOp.checkOclAnyCollectionsWarning(org.tzi.use.uml.ocl.expr.operations.OpGeneric, [Lorg.tzi.use.uml.ocl.type.Type;, org.tzi.use.uml.ocl.type.Type, org.tzi.use.config.Options$WarningType)> calls method <org.tzi.use.config.Options$WarningType.equals(java.lang.Object)> in (ExpStdOp.java:196)
     - Method <org.tzi.use.uml.ocl.expr.ExpStdOp.checkOclAnyCollectionsWarning(org.tzi.use.uml.ocl.expr.operations.OpGeneric, [Lorg.tzi.use.uml.ocl.type.Type;, org.tzi.use.uml.ocl.type.Type, org.tzi.use.config.Options$WarningType)> gets field <org.tzi.use.config.Options$WarningType.ERROR> in (ExpStdOp.java:196)
-    - Method <org.tzi.use.uml.sys.MSystem.enterNonQueryOperation(org.tzi.use.uml.sys.soil.SoilEvaluationContext, org.tzi.use.uml.sys.StatementEvaluationResult, org.tzi.use.uml.sys.MOperationCall, boolean)> calls method <org.tzi.use.config.Options.getCheckTransitions()> in (MSystem.java:539)
-    - Method <org.tzi.use.uml.sys.MSystem.exitNonQueryOperation(org.tzi.use.uml.sys.soil.SoilEvaluationContext, org.tzi.use.uml.sys.StatementEvaluationResult, org.tzi.use.uml.ocl.value.Value)> calls method <org.tzi.use.config.Options.getCheckTransitions()> in (MSystem.java:670)
+    - Method <org.tzi.use.uml.sys.MSystem.enterNonQueryOperation(org.tzi.use.uml.sys.soil.SoilEvaluationContext, org.tzi.use.uml.sys.StatementEvaluationResult, org.tzi.use.uml.sys.MOperationCall, boolean)> calls method <org.tzi.use.config.Options.getCheckTransitions()> in (MSystem.java:594)
+    - Method <org.tzi.use.uml.sys.MSystem.exitNonQueryOperation(org.tzi.use.uml.sys.soil.SoilEvaluationContext, org.tzi.use.uml.sys.StatementEvaluationResult, org.tzi.use.uml.ocl.value.Value)> calls method <org.tzi.use.config.Options.getCheckTransitions()> in (MSystem.java:725)
     - Method <org.tzi.use.uml.sys.MSystemState.check(java.io.PrintWriter, boolean, boolean, boolean, java.util.List)> gets field <org.tzi.use.config.Options.EVAL_NUMTHREADS> in (MSystemState.java:1564)
     - Method <org.tzi.use.uml.sys.MSystemState.check(java.io.PrintWriter, boolean, boolean, boolean, java.util.List)> gets field <org.tzi.use.config.Options.EVAL_NUMTHREADS> in (MSystemState.java:1565)
     - Method <org.tzi.use.uml.sys.MSystemState.check(java.io.PrintWriter, boolean, boolean, boolean, java.util.List)> gets field <org.tzi.use.config.Options.EVAL_NUMTHREADS> in (MSystemState.java:1617)
@@ -664,7 +664,7 @@ Cycle detected: Slice analysis ->
   2. Dependencies of Slice uml
     - Field <org.tzi.use.uml.sys.MSystem.fGenerator> has type <org.tzi.use.gen.tool.GGenerator> in (MSystem.java:0)
     - Method <org.tzi.use.uml.sys.MSystem.generator()> has return type <org.tzi.use.gen.tool.GGenerator> in (MSystem.java:0)
-    - Method <org.tzi.use.uml.sys.MSystem.init()> calls constructor <org.tzi.use.gen.tool.GGenerator.<init>(org.tzi.use.uml.sys.MSystem)> in (MSystem.java:156)
+    - Method <org.tzi.use.uml.sys.MSystem.init()> calls constructor <org.tzi.use.gen.tool.GGenerator.<init>(org.tzi.use.uml.sys.MSystem)> in (MSystem.java:162)
   3. Dependencies of Slice gen
     - Field <org.tzi.use.gen.assl.statics.BasicInstructionCoverageCalulator.coverage> has type <org.tzi.use.analysis.coverage.BasicCoverageData> in (BasicInstructionCoverageCalulator.java:0)
     - Method <org.tzi.use.gen.assl.statics.BasicInstructionCoverageCalulator.calcualteCoverage(java.util.List)> has return type <org.tzi.use.analysis.coverage.BasicCoverageData> in (BasicInstructionCoverageCalulator.java:0)
@@ -2685,8 +2685,8 @@ Cycle detected: Slice config ->
     - Method <org.tzi.use.uml.ocl.expr.ExpStdOp.checkTypeSystemWarnings(org.tzi.use.uml.ocl.expr.operations.OpGeneric, [Lorg.tzi.use.uml.ocl.expr.Expression;, [Lorg.tzi.use.uml.ocl.type.Type;, org.tzi.use.uml.ocl.type.Type)> gets field <org.tzi.use.config.Options$WarningType.WARN> in (ExpStdOp.java:141)
     - Method <org.tzi.use.uml.ocl.expr.ExpStdOp.checkOclAnyCollectionsWarning(org.tzi.use.uml.ocl.expr.operations.OpGeneric, [Lorg.tzi.use.uml.ocl.type.Type;, org.tzi.use.uml.ocl.type.Type, org.tzi.use.config.Options$WarningType)> calls method <org.tzi.use.config.Options$WarningType.equals(java.lang.Object)> in (ExpStdOp.java:196)
     - Method <org.tzi.use.uml.ocl.expr.ExpStdOp.checkOclAnyCollectionsWarning(org.tzi.use.uml.ocl.expr.operations.OpGeneric, [Lorg.tzi.use.uml.ocl.type.Type;, org.tzi.use.uml.ocl.type.Type, org.tzi.use.config.Options$WarningType)> gets field <org.tzi.use.config.Options$WarningType.ERROR> in (ExpStdOp.java:196)
-    - Method <org.tzi.use.uml.sys.MSystem.enterNonQueryOperation(org.tzi.use.uml.sys.soil.SoilEvaluationContext, org.tzi.use.uml.sys.StatementEvaluationResult, org.tzi.use.uml.sys.MOperationCall, boolean)> calls method <org.tzi.use.config.Options.getCheckTransitions()> in (MSystem.java:539)
-    - Method <org.tzi.use.uml.sys.MSystem.exitNonQueryOperation(org.tzi.use.uml.sys.soil.SoilEvaluationContext, org.tzi.use.uml.sys.StatementEvaluationResult, org.tzi.use.uml.ocl.value.Value)> calls method <org.tzi.use.config.Options.getCheckTransitions()> in (MSystem.java:670)
+    - Method <org.tzi.use.uml.sys.MSystem.enterNonQueryOperation(org.tzi.use.uml.sys.soil.SoilEvaluationContext, org.tzi.use.uml.sys.StatementEvaluationResult, org.tzi.use.uml.sys.MOperationCall, boolean)> calls method <org.tzi.use.config.Options.getCheckTransitions()> in (MSystem.java:594)
+    - Method <org.tzi.use.uml.sys.MSystem.exitNonQueryOperation(org.tzi.use.uml.sys.soil.SoilEvaluationContext, org.tzi.use.uml.sys.StatementEvaluationResult, org.tzi.use.uml.ocl.value.Value)> calls method <org.tzi.use.config.Options.getCheckTransitions()> in (MSystem.java:725)
     - Method <org.tzi.use.uml.sys.MSystemState.check(java.io.PrintWriter, boolean, boolean, boolean, java.util.List)> gets field <org.tzi.use.config.Options.EVAL_NUMTHREADS> in (MSystemState.java:1564)
     - Method <org.tzi.use.uml.sys.MSystemState.check(java.io.PrintWriter, boolean, boolean, boolean, java.util.List)> gets field <org.tzi.use.config.Options.EVAL_NUMTHREADS> in (MSystemState.java:1565)
     - Method <org.tzi.use.uml.sys.MSystemState.check(java.io.PrintWriter, boolean, boolean, boolean, java.util.List)> gets field <org.tzi.use.config.Options.EVAL_NUMTHREADS> in (MSystemState.java:1617)
@@ -2765,8 +2765,8 @@ Cycle detected: Slice config ->
     - Method <org.tzi.use.uml.ocl.expr.ExpStdOp.checkTypeSystemWarnings(org.tzi.use.uml.ocl.expr.operations.OpGeneric, [Lorg.tzi.use.uml.ocl.expr.Expression;, [Lorg.tzi.use.uml.ocl.type.Type;, org.tzi.use.uml.ocl.type.Type)> gets field <org.tzi.use.config.Options$WarningType.WARN> in (ExpStdOp.java:141)
     - Method <org.tzi.use.uml.ocl.expr.ExpStdOp.checkOclAnyCollectionsWarning(org.tzi.use.uml.ocl.expr.operations.OpGeneric, [Lorg.tzi.use.uml.ocl.type.Type;, org.tzi.use.uml.ocl.type.Type, org.tzi.use.config.Options$WarningType)> calls method <org.tzi.use.config.Options$WarningType.equals(java.lang.Object)> in (ExpStdOp.java:196)
     - Method <org.tzi.use.uml.ocl.expr.ExpStdOp.checkOclAnyCollectionsWarning(org.tzi.use.uml.ocl.expr.operations.OpGeneric, [Lorg.tzi.use.uml.ocl.type.Type;, org.tzi.use.uml.ocl.type.Type, org.tzi.use.config.Options$WarningType)> gets field <org.tzi.use.config.Options$WarningType.ERROR> in (ExpStdOp.java:196)
-    - Method <org.tzi.use.uml.sys.MSystem.enterNonQueryOperation(org.tzi.use.uml.sys.soil.SoilEvaluationContext, org.tzi.use.uml.sys.StatementEvaluationResult, org.tzi.use.uml.sys.MOperationCall, boolean)> calls method <org.tzi.use.config.Options.getCheckTransitions()> in (MSystem.java:539)
-    - Method <org.tzi.use.uml.sys.MSystem.exitNonQueryOperation(org.tzi.use.uml.sys.soil.SoilEvaluationContext, org.tzi.use.uml.sys.StatementEvaluationResult, org.tzi.use.uml.ocl.value.Value)> calls method <org.tzi.use.config.Options.getCheckTransitions()> in (MSystem.java:670)
+    - Method <org.tzi.use.uml.sys.MSystem.enterNonQueryOperation(org.tzi.use.uml.sys.soil.SoilEvaluationContext, org.tzi.use.uml.sys.StatementEvaluationResult, org.tzi.use.uml.sys.MOperationCall, boolean)> calls method <org.tzi.use.config.Options.getCheckTransitions()> in (MSystem.java:594)
+    - Method <org.tzi.use.uml.sys.MSystem.exitNonQueryOperation(org.tzi.use.uml.sys.soil.SoilEvaluationContext, org.tzi.use.uml.sys.StatementEvaluationResult, org.tzi.use.uml.ocl.value.Value)> calls method <org.tzi.use.config.Options.getCheckTransitions()> in (MSystem.java:725)
     - Method <org.tzi.use.uml.sys.MSystemState.check(java.io.PrintWriter, boolean, boolean, boolean, java.util.List)> gets field <org.tzi.use.config.Options.EVAL_NUMTHREADS> in (MSystemState.java:1564)
     - Method <org.tzi.use.uml.sys.MSystemState.check(java.io.PrintWriter, boolean, boolean, boolean, java.util.List)> gets field <org.tzi.use.config.Options.EVAL_NUMTHREADS> in (MSystemState.java:1565)
     - Method <org.tzi.use.uml.sys.MSystemState.check(java.io.PrintWriter, boolean, boolean, boolean, java.util.List)> gets field <org.tzi.use.config.Options.EVAL_NUMTHREADS> in (MSystemState.java:1617)
@@ -2835,7 +2835,7 @@ Cycle detected: Slice config ->
   4. Dependencies of Slice uml
     - Field <org.tzi.use.uml.sys.MSystem.fGenerator> has type <org.tzi.use.gen.tool.GGenerator> in (MSystem.java:0)
     - Method <org.tzi.use.uml.sys.MSystem.generator()> has return type <org.tzi.use.gen.tool.GGenerator> in (MSystem.java:0)
-    - Method <org.tzi.use.uml.sys.MSystem.init()> calls constructor <org.tzi.use.gen.tool.GGenerator.<init>(org.tzi.use.uml.sys.MSystem)> in (MSystem.java:156)
+    - Method <org.tzi.use.uml.sys.MSystem.init()> calls constructor <org.tzi.use.gen.tool.GGenerator.<init>(org.tzi.use.uml.sys.MSystem)> in (MSystem.java:162)
   5. Dependencies of Slice gen
     - Constructor <org.tzi.use.gen.assl.dynamics.GEvalInstrTry.<init>(boolean)> gets field <org.tzi.use.config.Options.testMode> in (GEvalInstrTry.java:36)
     - Method <org.tzi.use.gen.tool.GGenerator.internalError(org.tzi.use.gen.assl.dynamics.GEvaluationException, long)> gets field <org.tzi.use.config.Options.LINE_SEPARATOR> in (GGenerator.java:76)
@@ -2901,8 +2901,8 @@ Cycle detected: Slice config ->
     - Method <org.tzi.use.uml.ocl.expr.ExpStdOp.checkTypeSystemWarnings(org.tzi.use.uml.ocl.expr.operations.OpGeneric, [Lorg.tzi.use.uml.ocl.expr.Expression;, [Lorg.tzi.use.uml.ocl.type.Type;, org.tzi.use.uml.ocl.type.Type)> gets field <org.tzi.use.config.Options$WarningType.WARN> in (ExpStdOp.java:141)
     - Method <org.tzi.use.uml.ocl.expr.ExpStdOp.checkOclAnyCollectionsWarning(org.tzi.use.uml.ocl.expr.operations.OpGeneric, [Lorg.tzi.use.uml.ocl.type.Type;, org.tzi.use.uml.ocl.type.Type, org.tzi.use.config.Options$WarningType)> calls method <org.tzi.use.config.Options$WarningType.equals(java.lang.Object)> in (ExpStdOp.java:196)
     - Method <org.tzi.use.uml.ocl.expr.ExpStdOp.checkOclAnyCollectionsWarning(org.tzi.use.uml.ocl.expr.operations.OpGeneric, [Lorg.tzi.use.uml.ocl.type.Type;, org.tzi.use.uml.ocl.type.Type, org.tzi.use.config.Options$WarningType)> gets field <org.tzi.use.config.Options$WarningType.ERROR> in (ExpStdOp.java:196)
-    - Method <org.tzi.use.uml.sys.MSystem.enterNonQueryOperation(org.tzi.use.uml.sys.soil.SoilEvaluationContext, org.tzi.use.uml.sys.StatementEvaluationResult, org.tzi.use.uml.sys.MOperationCall, boolean)> calls method <org.tzi.use.config.Options.getCheckTransitions()> in (MSystem.java:539)
-    - Method <org.tzi.use.uml.sys.MSystem.exitNonQueryOperation(org.tzi.use.uml.sys.soil.SoilEvaluationContext, org.tzi.use.uml.sys.StatementEvaluationResult, org.tzi.use.uml.ocl.value.Value)> calls method <org.tzi.use.config.Options.getCheckTransitions()> in (MSystem.java:670)
+    - Method <org.tzi.use.uml.sys.MSystem.enterNonQueryOperation(org.tzi.use.uml.sys.soil.SoilEvaluationContext, org.tzi.use.uml.sys.StatementEvaluationResult, org.tzi.use.uml.sys.MOperationCall, boolean)> calls method <org.tzi.use.config.Options.getCheckTransitions()> in (MSystem.java:594)
+    - Method <org.tzi.use.uml.sys.MSystem.exitNonQueryOperation(org.tzi.use.uml.sys.soil.SoilEvaluationContext, org.tzi.use.uml.sys.StatementEvaluationResult, org.tzi.use.uml.ocl.value.Value)> calls method <org.tzi.use.config.Options.getCheckTransitions()> in (MSystem.java:725)
     - Method <org.tzi.use.uml.sys.MSystemState.check(java.io.PrintWriter, boolean, boolean, boolean, java.util.List)> gets field <org.tzi.use.config.Options.EVAL_NUMTHREADS> in (MSystemState.java:1564)
     - Method <org.tzi.use.uml.sys.MSystemState.check(java.io.PrintWriter, boolean, boolean, boolean, java.util.List)> gets field <org.tzi.use.config.Options.EVAL_NUMTHREADS> in (MSystemState.java:1565)
     - Method <org.tzi.use.uml.sys.MSystemState.check(java.io.PrintWriter, boolean, boolean, boolean, java.util.List)> gets field <org.tzi.use.config.Options.EVAL_NUMTHREADS> in (MSystemState.java:1617)
@@ -2960,7 +2960,7 @@ Cycle detected: Slice config ->
   3. Dependencies of Slice uml
     - Field <org.tzi.use.uml.sys.MSystem.fGenerator> has type <org.tzi.use.gen.tool.GGenerator> in (MSystem.java:0)
     - Method <org.tzi.use.uml.sys.MSystem.generator()> has return type <org.tzi.use.gen.tool.GGenerator> in (MSystem.java:0)
-    - Method <org.tzi.use.uml.sys.MSystem.init()> calls constructor <org.tzi.use.gen.tool.GGenerator.<init>(org.tzi.use.uml.sys.MSystem)> in (MSystem.java:156)
+    - Method <org.tzi.use.uml.sys.MSystem.init()> calls constructor <org.tzi.use.gen.tool.GGenerator.<init>(org.tzi.use.uml.sys.MSystem)> in (MSystem.java:162)
   4. Dependencies of Slice gen
     - Constructor <org.tzi.use.gen.assl.dynamics.GEvalInstrTry.<init>(boolean)> gets field <org.tzi.use.config.Options.testMode> in (GEvalInstrTry.java:36)
     - Method <org.tzi.use.gen.tool.GGenerator.internalError(org.tzi.use.gen.assl.dynamics.GEvaluationException, long)> gets field <org.tzi.use.config.Options.LINE_SEPARATOR> in (GGenerator.java:76)
@@ -3017,7 +3017,7 @@ Cycle detected: Slice config ->
   3. Dependencies of Slice uml
     - Field <org.tzi.use.uml.sys.MSystem.fGenerator> has type <org.tzi.use.gen.tool.GGenerator> in (MSystem.java:0)
     - Method <org.tzi.use.uml.sys.MSystem.generator()> has return type <org.tzi.use.gen.tool.GGenerator> in (MSystem.java:0)
-    - Method <org.tzi.use.uml.sys.MSystem.init()> calls constructor <org.tzi.use.gen.tool.GGenerator.<init>(org.tzi.use.uml.sys.MSystem)> in (MSystem.java:156)
+    - Method <org.tzi.use.uml.sys.MSystem.init()> calls constructor <org.tzi.use.gen.tool.GGenerator.<init>(org.tzi.use.uml.sys.MSystem)> in (MSystem.java:162)
   4. Dependencies of Slice gen
     - Method <org.tzi.use.gen.tool.GGenerator.startProcedure(java.lang.String, org.tzi.use.gen.tool.GGeneratorArguments)> calls method <org.tzi.use.parser.generator.ASSLCompiler.compileProcedures(org.tzi.use.uml.mm.MModel, java.io.InputStream, java.lang.String, java.io.PrintWriter)> in (GGenerator.java:112)
     - Method <org.tzi.use.gen.tool.GGenerator.startProcedure(java.lang.String, org.tzi.use.gen.tool.GGeneratorArguments)> calls method <org.tzi.use.parser.generator.ASSLCompiler.compileProcedureCall(org.tzi.use.uml.mm.MModel, org.tzi.use.uml.sys.MSystemState, java.util.List, java.lang.String, java.lang.String, java.io.PrintWriter)> in (GGenerator.java:119)
@@ -3275,7 +3275,7 @@ Cycle detected: Slice gen ->
   3. Dependencies of Slice uml
     - Field <org.tzi.use.uml.sys.MSystem.fGenerator> has type <org.tzi.use.gen.tool.GGenerator> in (MSystem.java:0)
     - Method <org.tzi.use.uml.sys.MSystem.generator()> has return type <org.tzi.use.gen.tool.GGenerator> in (MSystem.java:0)
-    - Method <org.tzi.use.uml.sys.MSystem.init()> calls constructor <org.tzi.use.gen.tool.GGenerator.<init>(org.tzi.use.uml.sys.MSystem)> in (MSystem.java:156)
+    - Method <org.tzi.use.uml.sys.MSystem.init()> calls constructor <org.tzi.use.gen.tool.GGenerator.<init>(org.tzi.use.uml.sys.MSystem)> in (MSystem.java:162)
 Cycle detected: Slice gen -> 
                 Slice parser -> 
                 Slice util -> 
@@ -3331,7 +3331,7 @@ Cycle detected: Slice gen ->
   4. Dependencies of Slice uml
     - Field <org.tzi.use.uml.sys.MSystem.fGenerator> has type <org.tzi.use.gen.tool.GGenerator> in (MSystem.java:0)
     - Method <org.tzi.use.uml.sys.MSystem.generator()> has return type <org.tzi.use.gen.tool.GGenerator> in (MSystem.java:0)
-    - Method <org.tzi.use.uml.sys.MSystem.init()> calls constructor <org.tzi.use.gen.tool.GGenerator.<init>(org.tzi.use.uml.sys.MSystem)> in (MSystem.java:156)
+    - Method <org.tzi.use.uml.sys.MSystem.init()> calls constructor <org.tzi.use.gen.tool.GGenerator.<init>(org.tzi.use.uml.sys.MSystem)> in (MSystem.java:162)
 Cycle detected: Slice gen -> 
                 Slice uml -> 
                 Slice gen
@@ -3360,7 +3360,7 @@ Cycle detected: Slice gen ->
   2. Dependencies of Slice uml
     - Field <org.tzi.use.uml.sys.MSystem.fGenerator> has type <org.tzi.use.gen.tool.GGenerator> in (MSystem.java:0)
     - Method <org.tzi.use.uml.sys.MSystem.generator()> has return type <org.tzi.use.gen.tool.GGenerator> in (MSystem.java:0)
-    - Method <org.tzi.use.uml.sys.MSystem.init()> calls constructor <org.tzi.use.gen.tool.GGenerator.<init>(org.tzi.use.uml.sys.MSystem)> in (MSystem.java:156)
+    - Method <org.tzi.use.uml.sys.MSystem.init()> calls constructor <org.tzi.use.gen.tool.GGenerator.<init>(org.tzi.use.uml.sys.MSystem)> in (MSystem.java:162)
 Cycle detected: Slice gen -> 
                 Slice uml -> 
                 Slice graph -> 
@@ -3716,7 +3716,7 @@ Cycle detected: Slice gen ->
   4. Dependencies of Slice uml
     - Field <org.tzi.use.uml.sys.MSystem.fGenerator> has type <org.tzi.use.gen.tool.GGenerator> in (MSystem.java:0)
     - Method <org.tzi.use.uml.sys.MSystem.generator()> has return type <org.tzi.use.gen.tool.GGenerator> in (MSystem.java:0)
-    - Method <org.tzi.use.uml.sys.MSystem.init()> calls constructor <org.tzi.use.gen.tool.GGenerator.<init>(org.tzi.use.uml.sys.MSystem)> in (MSystem.java:156)
+    - Method <org.tzi.use.uml.sys.MSystem.init()> calls constructor <org.tzi.use.gen.tool.GGenerator.<init>(org.tzi.use.uml.sys.MSystem)> in (MSystem.java:162)
 Cycle detected: Slice gen -> 
                 Slice util -> 
                 Slice uml -> 
@@ -3768,7 +3768,7 @@ Cycle detected: Slice gen ->
   3. Dependencies of Slice uml
     - Field <org.tzi.use.uml.sys.MSystem.fGenerator> has type <org.tzi.use.gen.tool.GGenerator> in (MSystem.java:0)
     - Method <org.tzi.use.uml.sys.MSystem.generator()> has return type <org.tzi.use.gen.tool.GGenerator> in (MSystem.java:0)
-    - Method <org.tzi.use.uml.sys.MSystem.init()> calls constructor <org.tzi.use.gen.tool.GGenerator.<init>(org.tzi.use.uml.sys.MSystem)> in (MSystem.java:156)
+    - Method <org.tzi.use.uml.sys.MSystem.init()> calls constructor <org.tzi.use.gen.tool.GGenerator.<init>(org.tzi.use.uml.sys.MSystem)> in (MSystem.java:162)
 Cycle detected: Slice gen -> 
                 Slice util -> 
                 Slice uml -> 
