@@ -1511,43 +1511,21 @@ example[]{label="fig:GraphSequence"}](Screenshots/GUI/GraphSequence.png){#fig:Gr
 
 The factorial example specified in section
 [2.3.4](#factorialSpec){reference-type="ref" reference="factorialSpec"}
-includes nested operation calls. The following commands show the
-computation of 3!.
+defines `fac` as a recursive OCL query. After loading the model, run:
 
     use> !create r : Rec
-    use> !openter r fac(3)
-    precondition `pre1' is true
-    use> !openter r fac(2)
-    precondition `pre1' is true
-    use> !openter r fac(1)
-    precondition `pre1' is true
+    use> ? r.fac(3)
 
-The call stack now looks like this.
+USE prints precondition and postcondition warnings before the result.
+The postcondition for `fac(1)` calls `fac(0)`, which violates the
+precondition `n > 0`. The final result is:
 
-    use> info opstack
-    active operations:
-    1. Rec::fac(n : Integer) : Integer
-    2. Rec::fac(n : Integer) : Integer
-    3. Rec::fac(n : Integer) : Integer
+    -> 6 : Integer
 
-We exit the operations in reverse order and provide result values that
-satisfy the postcondition.
-
-    use> !opexit 1
-    postcondition `post1' is true
-    use> !opexit 2
-    postcondition `post1' is true
-    use> !opexit 6
-    postcondition `post1' is true
-
-The screenshot in figure
-[3.11](#fig:NestedSequence){reference-type="ref"
-reference="fig:NestedSequence"} shows the sequence diagram automatically
-generated from the example. Note the stacked activation frames resulting
-from the recursion.
-
-![Sequence diagram of the factorial
-example[]{label="fig:NestedSequence"}](Screenshots/GUI/NestedSequence.png){#fig:NestedSequence}
+`!openter r fac(3)` fails because `fac` has an OCL body. OCL query
+calls, including the recursive calls in this example, do not appear in
+the sequence diagram. To record simulated calls to operations without
+a body, use `!openter` and `!opexit`, as in the preceding example.
 
 ## GUI Reference
 
