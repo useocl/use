@@ -11,5 +11,5 @@ end
 constraints
 
 context Rec::fac(n : Integer) : Integer
-  pre:  n > 0
-  post: result = n * fac(n - 1)
+  pre:  n >= 0
+  post: result = if n <= 1 then 1 else n * self.fac(n - 1) endif

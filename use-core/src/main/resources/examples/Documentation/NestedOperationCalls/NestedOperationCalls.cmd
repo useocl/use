@@ -1,14 +1,4 @@
--- Opens the class diagram:
--- open examples/Documentation/NestedOperationCalls/NestedOperationCalls.use
-
--- Creates the object diagram:
--- read examples/Documentation/NestedOperationCalls/NestedOperationCalls.cmd
+-- After loading NestedOperationCalls.use, run this file to calculate the factorial of 3.
 
 !create r : Rec
-
-!openter r fac(3)
-!openter r fac(2)
-!openter r fac(1)
-!opexit 1
-!opexit 2
-!opexit 6
+? r.fac(3)

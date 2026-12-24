@@ -261,8 +261,8 @@ example[]{label="fig:GraphClassDiagram"}](Pictures/GraphClassDiagram.png){#fig:G
 
 #### Factorial {#factorialExample}
 
-The factorial example shows how operation calls may be nested in the
-simulation. It also shows that postconditions may be specified on
+The factorial example shows nested calls to a query operation. It
+also shows that postconditions may be specified on
 operations without side effects. An OCL expression can be given to
 describe the computation of a side effect free operation. In the
 example, we use a recursive definition of the factorial function. There
@@ -1009,11 +1009,11 @@ reference="factorialExample"} is specified below.
     constraints
 
     context Rec::fac(n : Integer) : Integer
-      pre:  n > 0
-      post: result = n * fac(n - 1)
+      pre:  n >= 0
+      post: result = if n <= 1 then 1 else n * self.fac(n - 1) endif
 
-The postcondition reflects the inductive case of the definition of the
-factorial function.
+The postcondition covers both the base case (0! = 1! = 1) and the
+recursive case.
 
 ## Analyzing the formal Specification
 
@@ -1515,11 +1515,6 @@ defines `fac` as a recursive OCL query. After loading the model, run:
 
     use> !create r : Rec
     use> ? r.fac(3)
-
-USE prints precondition and postcondition warnings before the result.
-The postcondition for `fac(1)` calls `fac(0)`, which violates the
-precondition `n > 0`. The final result is:
-
     -> 6 : Integer
 
 `!openter r fac(3)` fails because `fac` has an OCL body. OCL query
